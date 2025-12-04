@@ -1,0 +1,30 @@
+{
+  "experiment_name": "experiment_20251203_171328",
+  "timestamp": "20251203_171328",
+  "config": {
+    "num_poisons": 50,
+    "trigger_size": 8,
+    "epsilon": 16.0,
+    "attack_pairs": [
+      [
+        3,
+        5
+      ]
+    ],
+    "epochs": 5
+  },
+  "results": {
+    "clean_model": {
+      "clean_accuracy": 0.0,
+      "attack_success_rate": 100.0
+    },
+    "poisoned_model": {
+      "clean_accuracy": 0.0,
+      "attack_success_rate": 100.0
+    }
+  },
+  "model_paths": {
+    "clean_model": "C:\\Users\\praty\\OneDrive\\Documents\\Projects\\Major project\\outputs\\experiment_20251203_171328\\models\\clean_model.pth",
+    "poisoned_model": "C:\\Users\\praty\\OneDrive\\Documents\\Projects\\Major project\\outputs\\experiment_20251203_171328\\models\\poisoned_model.pth"
+  }
+}
